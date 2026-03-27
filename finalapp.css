@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+}
+
+/* top navbar */
+#head {
+    width: 100%;
+    background-color: #2f2f2f;
+    padding: 18px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+#head button {
+    background-color: #3fb54a;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#head button:hover {
+    background-color: #35a340;
+}
+
+/* cards container */
+#root {
+    width: 92%;
+    margin: 28px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+}
+
+/* card */
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+/* card image */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+/* card content */
+.card-content {
+    padding: 14px 16px 16px;
+}
+
+/* first row */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.card-header h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #222;
+}
+
+.rating {
+    background-color: #f4c430;
+    color: white;
+    min-width: 28px;
+    height: 28px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* second row */
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #444;
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+/* third row */
+.card-location {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #444;
+    font-size: 15px;
+}
+
+/* responsive */
+@media (max-width: 1200px) {
+    #root {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 900px) {
+    #root {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    #root {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    #head {
+        justify-content: center;
+    }
+}
+
+
+
+/* Popup background container */
+#filterPopup{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    width: 320px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+/* Popup title */
+#filterPopup h3{
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Filter option layout */
+.filterOption{
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* Radio buttons spacing */
+.filterOption input{
+    margin-right: 8px;
+}
+
+/* Buttons container */
+#filterPopup button{
+    margin-top: 15px;
+    margin-right: 10px;
+    padding: 8px 18px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Button hover */
+#filterPopup button:hover{
+    background-color: #45a049;
+}
+
+/* Hidden class */
+.hidden{
+    display: none;
+}
